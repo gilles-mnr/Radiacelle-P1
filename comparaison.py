@@ -1,7 +1,9 @@
 #
 # Superposition des courbes simulées et des mesures réelles, puis sauvegarde des graphiques en PNG
 #
-
+# Ce fichier a été partiellement généré par IA, afin d'améliorer les résultats et réduire le bruit
+# L'IA a également été utilisée pour gagner du temps dans les taches "bulk" ou répétitives:
+# (e.g. générer les graphs à la fin, changer la couleurs des courbes)
 import os
 
 import matplotlib.pyplot as plt
@@ -9,6 +11,9 @@ import numpy as np
 
 # Importer simulation lance les calculs et crée les figures matplotlib de base
 import simulation as sim
+
+# Ce fichier n'est pas fourni dans le rapport, car il n'est pas intéressant
+# il sert uniq. à importer les valeurs de Trackerepuis un fichier .csv
 from donnees_reelles import charger_donnees_reelles
 
 

@@ -327,7 +327,7 @@ for x_cheminee, y_cheminee in cheminees:
         if __name__ == "__main__":
             print(
                 f"Cheminée (x={x_cheminee:4.1f} m) : "
-                f"t = {t_l:.3f} s | Cure-dent n°{l_1 / 0.25:.2f}"
+                f"t = {t_l:.3f} s | Cure-dent: trou n°{l_1 / 0.25:.2f}"
             )
 
 
