@@ -1,0 +1,5 @@
+graphs/
+venv/
+__pycache__/
+*.trk
+videos/
