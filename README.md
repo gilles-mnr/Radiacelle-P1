@@ -258,7 +258,9 @@ $$x = u\cos\alpha - v\sin\alpha + \frac{d}{2}, \qquad y = u\sin\alpha + v\cos\al
 
 Pour les vecteurs vitesses et accélérations (rotation pure) :
 
-$$\begin{pmatrix} \dot{x} \\ \dot{y} \end{pmatrix} = \begin{pmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{pmatrix} \begin{pmatrix} \dot{u} \\ \dot{v} \end{pmatrix}, \qquad \begin{pmatrix} \ddot{x} \\ \ddot{y} \end{pmatrix} = \begin{pmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{pmatrix} \begin{pmatrix} \ddot{u} \\ \ddot{v} \end{pmatrix}$$
+```math
+\begin{pmatrix} \dot{x} \\ \dot{y} \end{pmatrix} = \begin{pmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{pmatrix} \begin{pmatrix} \dot{u} \\ \dot{v} \end{pmatrix}, \qquad \begin{pmatrix} \ddot{x} \\ \ddot{y} \end{pmatrix} = \begin{pmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{pmatrix} \begin{pmatrix} \ddot{u} \\ \ddot{v} \end{pmatrix}
+```
 
 #### Énergies et rendement instantané
 
@@ -266,7 +268,13 @@ $$E_p = m g y, \qquad E_c = \frac{1}{2}m\left(\dot{x}^2 + \dot{y}^2\right), \qqu
 
 Le rendement énergétique instantané $\eta_i$ mesure l'efficacité de conversion entre énergie potentielle et énergie cinétique (en descente puis en remontée) :
 
-$$\eta_i = \begin{cases} -\dfrac{\Delta E_c}{\Delta E_p} & \text{si } \Delta E_p < 0 \text{ (phase de descente)} \\[10pt] -\dfrac{\Delta E_p}{\Delta E_c} & \text{si } \Delta E_p > 0 \text{ et } \Delta E_c \neq 0 \text{ (phase de remontée)} \\[10pt] 0 & \text{sinon} \end{cases}$$
+```math
+\eta_i = \begin{cases}
+-\dfrac{\Delta E_c}{\Delta E_p} & \text{si } \Delta E_p < 0 \text{ (phase de descente)} \\[10pt]
+-\dfrac{\Delta E_p}{\Delta E_c} & \text{si } \Delta E_p > 0 \text{ et } \Delta E_c \neq 0 \text{ (phase de remontée)} \\[10pt]
+0 & \text{sinon}
+\end{cases}
+```
 
 #### Balistique du cadeau et repérage des cure-dents
 
